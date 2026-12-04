@@ -2,6 +2,11 @@
 
 Aplicación profesional para auditoría de accesibilidad web basada en las pautas WCAG 2.2 AA. Utiliza FastAPI, PostgreSQL, Playwright y la IA de Google Gemini para generar resúmenes ejecutivos y planes de acción automáticos.
 
+## Capturas
+
+![Vista 1](docs/shot-1.png)
+
+
 ## 🚀 Despliegue en Railway
 
 1. **Crear Proyecto:** En Railway, crea un nuevo proyecto desde tu repositorio de GitHub.
